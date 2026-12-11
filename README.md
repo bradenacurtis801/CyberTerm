@@ -12,7 +12,14 @@ With it running, the app can:
 - list your agent sessions and show their transcripts;
 - start and resume agent sessions on the computer, and follow their
   background tasks;
+- run Claude Code and Codex through CyberTerm's own chat view instead of
+  a terminal, with each reply shown as it's written;
+- open terminals on the computer that keep running when you leave;
 - show your agents' usage limits.
+
+On the computer itself, the desktop app is a workspace with chat, files,
+changes and terminals, for this computer's projects and, over SSH, other
+computers' too.
 
 It runs on **macOS**, **Linux** and **Windows**.
 
@@ -44,9 +51,15 @@ CyberTerm is in early testing (alpha). Expect rough edges, and please
 | OpenCode | Planned | |
 | Amp | Planned | |
 
+Any other agent that speaks ACP (the Agent Client Protocol) can be
+added from the app, from the ACP Registry or by a command, and signed in to
+from the window. It has no terminal: its chats appear in the app, with its
+models, modes and tool calls, and its permission requests are decided
+there.
+
 Other agents (Cursor, GitHub Copilot, Kimi Code, Qwen Code and more) are
 being looked at. An agent can be supported once it lets another program
-see and answer its requests; we only list it here once that works and is
+see and answer its requests; we only list it above once that works and is
 tested. Each supported agent gets its own page under
 [docs/agents/](docs/agents/).
 
@@ -91,17 +104,20 @@ cyberterm-agentd setup
 This installs to `%USERPROFILE%\.local\bin`. If PowerShell can't find
 `cyberterm-agentd` afterwards, open a new window.
 
-### The CyberTerm Host app (macOS)
+### The CyberTerm Host app (macOS and Windows)
 
-A menu-bar app with the agent inside: it sets everything up, shows a QR
-code to pair your phone, and updates itself.
+A desktop app with the agent inside: it sets everything up, shows a QR
+code to pair your phone, and updates itself. Besides that it is a
+workspace with chat, files, changes and terminals, which also reaches other
+computers over SSH, and its settings show each agent's version, models and
+usage.
 
 ```sh
 brew tap bradenacurtis801/cyberterm https://github.com/bradenacurtis801/CyberTerm
 brew install --cask cyberterm-host
 ```
 
-Or download the `.dmg` from the newest
+Or download the `.dmg` (macOS) or the setup `.exe` (Windows) from the newest
 [release](https://github.com/bradenacurtis801/CyberTerm/releases).
 
 ### What `setup` does
@@ -143,6 +159,8 @@ login. Either way the app finds the agent on its own.
 | `cyberterm-agentd setup` | Install, repair, or pick up a new version |
 | `cyberterm-agentd uninstall` | Remove the background service and everything it added to your agents' settings |
 | `cyberterm-agentd pair` | Pair a phone: shows a QR code to scan with the app |
+| `cyberterm-agentd web` | Serve the desktop app to a browser on this computer (prints a link to open) |
+| `cyberterm-agentd new` | Start an agent in a terminal CyberTerm keeps running, and attach to it (`ls` lists terminals, `attach` rejoins one; detach with Ctrl-]) |
 | `cyberterm-agentd devices` | List paired phones (`unpair <id>` removes one) |
 | `cyberterm-agentd run` | Run in the foreground, for troubleshooting (stop the service first) |
 | `cyberterm-agentd --help` | Everything else |
@@ -211,9 +229,7 @@ to date as they do.
 
 1. **OpenCode and Amp.** Each one once it's working and tested; see
    [Supported agents](#supported-agents).
-2. **The Host app on Windows**: a signed installer, updating itself, as on
-   macOS.
-3. **Notifications when you're away.** Today the app only hears from your
+2. **Notifications when you're away.** Today the app only hears from your
    computer while it's connected (see [How it works](#how-it-works)). This
    adds phone notifications when an agent needs you or finishes, even with
    the app closed or away from your network. Delivering them takes a small
