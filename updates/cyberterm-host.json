@@ -1,19 +1,19 @@
 {
-  "version": "0.10.0",
-  "notes": "https://github.com/bradenacurtis801/CyberTerm/releases/tag/v0.10.0",
-  "pub_date": "2026-12-11T07:02:14Z",
+  "version": "0.11.0-beta.2",
+  "notes": "https://github.com/bradenacurtis801/CyberTerm/releases/tag/v0.11.0-beta.2",
+  "pub_date": "2026-12-13T06:26:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/CyberTerm-Host-0.10.0-macos-universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTGZ3TE9QNlNmdE8zWGMwNmp0OWdNRmczM3NsTnVOYXlLeTgvRVkvemovZ01Bci94VkNrODNucTBUajhwMXAzeXZYcllyakF0NmZhaEJweDVFYXVnMHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcwOTM3CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTAuMApVeE5kanVPc05JaVJheDlKM3IrSHcxTmJWU3V6VldzN21ubE1yVFRJcng3YjRSNlA1dGI1azVieFNCY1k4ZlJIUHVqb04ydkc4UTNRcGNCOG5DQlBEdz09Cg=="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/CyberTerm-Host-0.11.0-beta.2-macos-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFZBZGh0RTVncmpSc3g1K3liT2JucDZ6ZFhYYWZXZHZxZ1hwcDVxc1NNOVg0VGxYNk1YVXFTWWJLWUp3eG1yWjE1blN5S0l4U1VOSmNzQmtCY0tzcWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQzMDU1CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjIKemo3ajhrMXFzWndUYkliTFRRVTdyOE8wNVJ5S1B2MXUvS25maEREY0JicmM5RHZlQnhjd3ZRNlhsQU5XMStSZlFuejFjTU5nVWlsME1WTDRGK1NlQ0E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/CyberTerm-Host-0.10.0-macos-universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTGZ3TE9QNlNmdE8zWGMwNmp0OWdNRmczM3NsTnVOYXlLeTgvRVkvemovZ01Bci94VkNrODNucTBUajhwMXAzeXZYcllyakF0NmZhaEJweDVFYXVnMHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcwOTM3CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTAuMApVeE5kanVPc05JaVJheDlKM3IrSHcxTmJWU3V6VldzN21ubE1yVFRJcng3YjRSNlA1dGI1azVieFNCY1k4ZlJIUHVqb04ydkc4UTNRcGNCOG5DQlBEdz09Cg=="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/CyberTerm-Host-0.11.0-beta.2-macos-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFZBZGh0RTVncmpSc3g1K3liT2JucDZ6ZFhYYWZXZHZxZ1hwcDVxc1NNOVg0VGxYNk1YVXFTWWJLWUp3eG1yWjE1blN5S0l4U1VOSmNzQmtCY0tzcWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQzMDU1CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjIKemo3ajhrMXFzWndUYkliTFRRVTdyOE8wNVJ5S1B2MXUvS25maEREY0JicmM5RHZlQnhjd3ZRNlhsQU5XMStSZlFuejFjTU5nVWlsME1WTDRGK1NlQ0E9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/CyberTerm-Host-0.10.0-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTGF4SnJvYk1mdklIUXV4Zy9tUlV1WFpsaFh0TXdHVTJRakZuY2xCRnBkTGZMUFFTWUNkSUU1c0FzQ3JGM1NQN3ZZOEk2S3F3bjJibkRDMUxYbnFvakFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcxMjYzCWZpbGU6Q3liZXJUZXJtIEhvc3RfMC4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEwLjAKc2pTZnVoaE1sS2ZhRXVwZjRCNWV3UWdqaFY0SS85T1BoR0xLbDNYSlVWV0FkUXdMeTFwaURuUXpEdG9pUk1yMFgwSU9kTFJTY1cxYWFXN0txdlZzQ2c9PQo="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/CyberTerm-Host-0.11.0-beta.2-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTGNPNHl0YUkvU3RtVjlGZ2t4TjZzOExUUVQxVW5GSVNWVVJ6RzgzUDFmdDNHUVJwbEJZWExTbUxyVDQ2N2luTkg2MnFYNTVkK08zYStjZlpZY0dSWGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM4OTkwCWZpbGU6Q3liZXJUZXJtIEhvc3RfMC4xMS4wLWJldGEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wLWJldGEuMgo2QTlFSDdKc2IrNHFvKzczUDl5NEZHdXZJWmRFR1RCK3JsN3FIOVNoWEdUMktXSDRjUVN4aEVLVlhkS2lNYTFtZVhxV2RvM1plYm9EUU9HdVpvUTVDUT09Cg=="
     }
   }
 }
