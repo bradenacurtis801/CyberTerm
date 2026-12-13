@@ -1,25 +1,25 @@
 class CybertermAgent < Formula
   desc "CyberTerm host daemon: lets the CyberTerm app approve and follow your coding agents"
   homepage "https://github.com/bradenacurtis801/CyberTerm"
-  version "0.10.0"
+  version "0.11.0-beta.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/cyberterm-agent-aarch64-apple-darwin.tar.xz"
-      sha256 "3838681653ec267a9353e22e664fed9c5616dadba6ba6937672554eca8cd1d2a"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/cyberterm-agent-aarch64-apple-darwin.tar.xz"
+      sha256 "86a7fe3d389c9fd4d5cdace87175c6e22d3b026722535d246ba675be311e03a4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/cyberterm-agent-x86_64-apple-darwin.tar.xz"
-      sha256 "c3dc885a1ec196bd37bba0a781093b502e2e12cd0405cc798fc3820182c98057"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/cyberterm-agent-x86_64-apple-darwin.tar.xz"
+      sha256 "6763a5fecabadba9e20041c558f17792deff2bfa591793bf8b3d07a2d45d3c81"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/cyberterm-agent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5453b0180d24a346ab63d8b5cd01536b8f4cc9040f666e014a7afe9f7f6423c7"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/cyberterm-agent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4b290264cb76a7d126342f1349eb8c750d0bd68b11639746c1d703a7d4a6b9cb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.10.0/cyberterm-agent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fd5dd6ab0682f06d72a7bd78c6bb4faf873e27ccf5e045be1faf1d5d5d278b34"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.2/cyberterm-agent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "826b667c604befff894c34a51d7d888a5d72a6873cb3ec0cb2b34cd4829a64a7"
     end
   end
 
