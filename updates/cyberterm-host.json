@@ -1,19 +1,19 @@
 {
-  "version": "0.11.0-beta.5",
-  "notes": "https://github.com/bradenacurtis801/CyberTerm/releases/tag/v0.11.0-beta.5",
-  "pub_date": "2026-12-16T08:59:34Z",
+  "version": "0.11.0-beta.6",
+  "notes": "https://github.com/bradenacurtis801/CyberTerm/releases/tag/v0.11.0-beta.6",
+  "pub_date": "2026-12-19T01:28:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.5/CyberTerm-Host-0.11.0-beta.5-macos-universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFVvVnZjR0Q1djZUTXY4REQyamZYTkUyaUovSGFnajBCR2ZIcTZZbUVCOWs2MkZkbU9WYjcyY0FJeFZkSGRLWFVpZjN4MnVNZ1RJVDdnSlZLU2hBRHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4NzkwCWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjUKV2hKTlBPdVFpQUtWdjJqV3MxVEhZcHQyRmFXYXNtMERjSlFZRzF4c1JKbzZmYWpLdVZ3eXNQYkhpbndKbE95UXJ5b1FPck5Jd0RKK21qZDhJb09CQWc9PQo="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.6/CyberTerm-Host-0.11.0-beta.6-macos-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFhxK1M3M3RTL1pnZlY5aGNIMUhQeXZYZld3RmNrSmhzWndJakV1ZW1YaXFVajUvVWtpbk5PNDNJQU1hL0svRWExRzZUcE8yR0hsZjlrck9YTi9jZ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQzNTQ0CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjYKTkVNaWh3bkxQeDJxSlQxeXV6NjM0UXRVVUt2SWlFQWtXUUozWE5xN2pWaDFpbmljRnRhN1hNRTlONmw3SHFjcUw0d25RcmUwSlJldjg0SzdrQlpYRHc9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.5/CyberTerm-Host-0.11.0-beta.5-macos-universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFVvVnZjR0Q1djZUTXY4REQyamZYTkUyaUovSGFnajBCR2ZIcTZZbUVCOWs2MkZkbU9WYjcyY0FJeFZkSGRLWFVpZjN4MnVNZ1RJVDdnSlZLU2hBRHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA4NzkwCWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjUKV2hKTlBPdVFpQUtWdjJqV3MxVEhZcHQyRmFXYXNtMERjSlFZRzF4c1JKbzZmYWpLdVZ3eXNQYkhpbndKbE95UXJ5b1FPck5Jd0RKK21qZDhJb09CQWc9PQo="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.6/CyberTerm-Host-0.11.0-beta.6-macos-universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFhxK1M3M3RTL1pnZlY5aGNIMUhQeXZYZld3RmNrSmhzWndJakV1ZW1YaXFVajUvVWtpbk5PNDNJQU1hL0svRWExRzZUcE8yR0hsZjlrck9YTi9jZ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQzNTQ0CWZpbGU6Q3liZXJUZXJtIEhvc3QuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMC1iZXRhLjYKTkVNaWh3bkxQeDJxSlQxeXV6NjM0UXRVVUt2SWlFQWtXUUozWE5xN2pWaDFpbmljRnRhN1hNRTlONmw3SHFjcUw0d25RcmUwSlJldjg0SzdrQlpYRHc9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.5/CyberTerm-Host-0.11.0-beta.5-windows-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTFI0TmVNeUZGL3oycXhSZzJRMmpsVUxjYmZWYUtoMVhJK0k5KzROR1lrMUZnVUwyOGtWU0xFekNvYjlkZTZXZmFjYzlrY0FvM1NpYW44dGp4Um95b3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDExNTMwCWZpbGU6Q3liZXJUZXJtIEhvc3RfMC4xMS4wLWJldGEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wLWJldGEuNQpZQk9nV0xkaDZaUFZzSUlXdXJFR1JwTlNWei83bFAvVFZxZVo4QUZTTERVOWEzQlFHUXhZc1FRZnJHdno2dm5kUUJMTGQ1RXJEV0lzQU1pd2V2cjlDUT09Cg=="
+      "url": "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.6/CyberTerm-Host-0.11.0-beta.6-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNklFVjU0QjBXTGJ0cUF0SXc5MWZKVEpnV3dEaEppdG9CZnBzZ2RoODIycmlOdW45a0VOa0J5NzVtU0IzTEJTejRaNVVEVUJCY1Y2OUZJME1xclE4MzlIUTBmdS9URUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQwMjMyCWZpbGU6Q3liZXJUZXJtIEhvc3RfMC4xMS4wLWJldGEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wLWJldGEuNgp4emJELzhzS1BySU40UXRtVTBYR0hGR0NIdDhvN1FOZlVURmIydnVNTkJPZm5XZ212UVA4b3FZNzA1ZnFwZWZTMExZaUNTc0pUYi80VVJ6UmR1UDVEQT09Cg=="
     }
   }
 }
