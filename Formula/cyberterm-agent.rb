@@ -1,25 +1,25 @@
 class CybertermAgent < Formula
   desc "CyberTerm host daemon: lets the CyberTerm app approve and follow your coding agents"
   homepage "https://github.com/bradenacurtis801/CyberTerm"
-  version "0.11.0-beta.7"
+  version "0.11.0-beta.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.7/cyberterm-agent-aarch64-apple-darwin.tar.xz"
-      sha256 "68f594869a2d1a073efe90ac9250fdec3bcd540a5ba1e20bd692f0f677112ea6"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.8/cyberterm-agent-aarch64-apple-darwin.tar.xz"
+      sha256 "9cf91e5dfd198699b8274259112666709c5e86636e5368ff8639806d00c952fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.7/cyberterm-agent-x86_64-apple-darwin.tar.xz"
-      sha256 "ee341c111c1894a8519742b6b31dde7f99fcf92d229a9cc1dbbedb7a0e6025e2"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.8/cyberterm-agent-x86_64-apple-darwin.tar.xz"
+      sha256 "7292f7d3d4beef4d7dc40c1b6fa0b33e518c392fed17ed67462b20d130d60cae"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.7/cyberterm-agent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8428a3212028caad74425cf4b12bd8a113b36649c4a75db3e53b6c7681d6ddbc"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.8/cyberterm-agent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "64aa857d09204b1a0235e9cdcfb651f8d3032eff9794129d6cac86ecbeabbfce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.7/cyberterm-agent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b48419779d09f5a0d3ace49c789488e602762ba1a42a64822e1b0eadb3ef97b0"
+      url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v0.11.0-beta.8/cyberterm-agent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ebc2f63800bde181b74871c273110fc13c4f92c6961689c46f0ef156652264ec"
     end
   end
 
