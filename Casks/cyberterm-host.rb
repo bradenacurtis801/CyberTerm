@@ -1,6 +1,6 @@
 cask "cyberterm-host" do
-  version "0.11.0-beta.7"
-  sha256 "e0aac43cf4a2b313042542e36da2b276c9258167ec82304cee3e69273e7055c9"
+  version "0.11.0-beta.8"
+  sha256 "afd0f3bfceb6ae928cca3b3beb9ca735550d90e284e71b16700f80b876906d02"
 
   url "https://github.com/bradenacurtis801/CyberTerm/releases/download/v#{version}/CyberTerm-Host-#{version}.dmg"
   name "CyberTerm Host"
